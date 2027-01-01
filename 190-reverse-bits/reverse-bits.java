@@ -5,7 +5,9 @@ class Solution {
             int bit=n&1;
             rev=(rev<<1)|bit;
             n=n>>1;
+
         }
+        n=n>>1;
         return rev;
         
     }
